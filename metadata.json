@@ -1,0 +1,6 @@
+{
+  "name": "WaitWise",
+  "description": "A live digital queue manager that replaces paper tokens with digital live sync and QR codes for patient monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

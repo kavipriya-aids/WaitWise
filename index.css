@@ -1,0 +1,34 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  
+  --color-natural-bg: #FAF9F6;
+  --color-natural-text: #2D302E;
+  --color-natural-primary: #4A6741;
+  --color-natural-primary-light: #E8F0E5;
+  --color-natural-accent: #B4C6A6;
+  --color-natural-border: #E5E5E1;
+  --color-natural-border-hover: #D6D6D1;
+  --color-natural-input: #F5F5F0;
+  --color-natural-card-active: #FDFBF7;
+  --color-natural-dark: #2D302E;
+  --color-natural-muted: #8A8D8A;
+}
+
+/* Animations and custom layout styles */
+@keyframes pulse-subtle {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+body {
+  background-color: var(--color-natural-bg);
+  color: var(--color-natural-text);
+}
